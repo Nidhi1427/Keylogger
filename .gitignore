@@ -1,0 +1,3 @@
+__pycache__/
+*.py[cod]
+keyboard_events.jsonl
